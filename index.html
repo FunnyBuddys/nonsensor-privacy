@@ -35,12 +35,12 @@
 <main>
 <header>
   <div class="brand">Nonsensor</div>
-  <nav aria-label="Language"><a href="#en">English</a><a href="#de" lang="de">Deutsch</a></nav>
+  <nav aria-label="Language"><a href="#en">English</a><a href="#de" lang="de">Deutsch</a><a href="privacidade.html" lang="pt-BR">Português</a></nav>
 </header>
 
 <section id="en" lang="en">
 <h1>Privacy Policy</h1>
-<p class="meta">for the Android game “Nonsensor: Phone Puzzles” (package <code>com.seismicdrop.nonsensor</code>)<br>Last updated: 17 November 2026</p>
+<p class="meta">for the Android game “Nonsensor: Phone Puzzles” (package <code>com.seismicdrop.nonsensor</code>)<br>Last updated: 27 November 2026</p>
 
 <h2>1. Who is responsible</h2>
 <address>
@@ -59,15 +59,17 @@ E-mail: <a href="mailto:support@seismicdrop.com">support@seismicdrop.com</a>
   <li>Whatever your phone’s sensors measure (orientation, motion, light, proximity) and whatever settings the game reads (volume, brightness, dark mode, charging state, airplane mode, time) is evaluated on your device only, to solve puzzles. These values are never transmitted. If you leave the game in the middle of a level, it keeps that level’s starting values on your device until you come back, so the level continues correctly. They are not part of the device backup.</li>
   <li>Data leaves your device through the Google services built into the game: advertising, purchases, Google Play Games if you sign in, and, while you take part in counting, Google’s check that the game’s requests are genuine.</li>
   <li>The game itself fetches new levels and settings from a web space, and, only if you agree, sends anonymous counters. It never sends an identifier of you or your phone.</li>
+  <li>Where a law requires it, the game asks Google Play for your age group. In Europe it may ask once for your year of birth. Of both, only a short note stays on your device, and your age group never leaves it (section 9).</li>
 </ul>
 
 <h2>3. What is stored on your device</h2>
 <p>Your save (solved levels, sparks, settings, skins) lives in the app’s private storage on your device. It is removed when you uninstall the app or clear its data. If Android’s device backup is enabled, the save may be part of that backup in your Google account.</p>
 <p>The game also keeps there the levels and settings it has fetched (section 7). If you take part in anonymous counting (section 8), it keeps the counters still waiting to be sent, a note of what has already been counted so that nothing is counted twice, and the variant drawn for your installation. None of this is an identifier, and it is not part of the device backup. While you take part in counting, Firebase’s software also keeps there the latest check mark and the days on which the check ran (section 8). Both may be part of the device backup; a check mark is valid only for a short time.</p>
+<p>If the game has learned something about your age (section 9), it keeps a short note there as well: whether the protection mode applies and whether you are under 16. The note is not part of your save or of the device backup.</p>
 
 <h2>4. Advertising (Google AdMob)</h2>
-<p>The game shows ads through Google AdMob, a service of Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. Ads appear no earlier than after the tenth solved level. Where the law requires it, we ask for your choice through Google’s consent platform before the first ad.</p>
-<p>To deliver ads, to measure them and to prevent fraud, Google collects through its advertising software in the app: your device’s advertising ID and other device identifiers, your IP address (from which an approximate location is derived), information about your device, how you interact with ads and with the app (for example app launches, taps and video views) and diagnostic data such as launch time and energy use. Personalised ads are shown only with your consent; without it you receive non-personalised ads. You can change your choice at any time under “Privacy options” in the game’s settings, and you can reset or delete your advertising ID in your Android settings.</p>
+<p>The game shows ads through Google AdMob, a service of Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. Ads appear no earlier than after the tenth solved level. Where the law requires it, we ask for your choice through Google’s consent platform before the first ad. In Europe the game first asks once for your year of birth (section 9).</p>
+<p>To deliver ads, to measure them and to prevent fraud, Google collects through its advertising software in the app: your device’s advertising ID and other device identifiers, your IP address (from which an approximate location is derived), information about your device, how you interact with ads and with the app (for example app launches, taps and video views) and diagnostic data such as launch time and energy use. Where consent is required, personalised ads are shown only with your consent; without it you receive non-personalised ads. In Brazil and in the protection mode, all ads are non-personalised, even with consent (section 9). You can change your choice at any time under “Privacy options” in the game’s settings, and you can reset or delete your advertising ID in your Android settings.</p>
 <p>Legal basis: your consent (Art. 6(1)(a) GDPR) where it is required; otherwise our legitimate interest in funding a free game (Art. 6(1)(f) GDPR).</p>
 <p>More information: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a> and <a href="https://business.safety.google/privacy/">business.safety.google/privacy</a>.</p>
 
@@ -83,7 +85,7 @@ E-mail: <a href="mailto:support@seismicdrop.com">support@seismicdrop.com</a>
 <p>Legal basis: our legitimate interest in keeping the game up to date and fixing errors quickly (Art. 6(1)(f) GDPR). More information: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.</p>
 
 <h2>8. Counting anonymously (optional)</h2>
-<p>Before your first daily puzzle the game asks once whether it may count anonymously. Only if you agree does it send counters to a database we run at Google Firebase (Firebase Realtime Database, a service of Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland). The database is located in Belgium.</p>
+<p>Before your first daily puzzle the game asks once whether it may count anonymously. In the protection mode (section 9) it neither asks nor counts. Only if you agree does it send counters to a database we run at Google Firebase (Firebase Realtime Database, a service of Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland). The database is located in Belgium.</p>
 <p>What is counted:</p>
 <ul>
   <li>for each level: that it was opened for the first time, solved for the first time, solved with a paid hint, or skipped;</li>
@@ -96,33 +98,48 @@ E-mail: <a href="mailto:support@seismicdrop.com">support@seismicdrop.com</a>
 <p><strong>The solve rate:</strong> the daily puzzle shows what share of players solved it today, once at least 20 have started it. For this the game reads two numbers from the same database, at most every 30 minutes, whether or not you take part in counting. The request names only the day. Nothing about you is sent, apart from the IP address that every request carries. If you take part in counting, this request also carries the check mark.</p>
 <p>Legal basis: your consent for counting (Art. 6(1)(a) GDPR); our legitimate interest in showing the solve rate and in protecting the database from forged requests (Art. 6(1)(f) GDPR).</p>
 
-<h2>9. Other technical processes</h2>
+<h2>9. Age information and protection for younger players</h2>
+<p><strong>Age information from Google Play:</strong> Some laws require app stores to pass on the age group of their users and require apps to take it into account, for example in Texas and Brazil and, from 2027, in California and other US states. Each time the game starts, it asks Google Play on your device whether such a law applies to you. Only then does it ask Google Play for your age group, for example “13 to 15” or “18 and over”. Google Play never passes on your exact age or your date of birth. Everywhere else the game asks for nothing, and you see no request from Google Play.</p>
+<p>From the answer the game derives a single note: “adult”, or “protected” if you are under 18 or if Google Play shares no age group. The note stays in the app’s private storage on your device. The age group itself, its source and everything else in the answer are discarded at once. The note never leaves your device: it does not go to us, to Google’s advertising, to Firebase or to Play Games, and it is not part of your save or of the device backup. How Google Play knows and shares your age group is explained in the <a href="https://support.google.com/googleplay/answer/17232873?hl=en">Google Play Help</a>.</p>
+<p><strong>The protection mode</strong> applies if Google Play reports an age under 18, if Google Play shares no age group where the law requires it, or if the age question showed that you are under 16 (see below). In the protection mode:</p>
+<ul>
+  <li>all ads are non-personalised, and no age is passed on with them;</li>
+  <li>the game does not count anonymously, sends no counters, does not run Google’s check of its requests (section 8) and does not ask whether it may count;</li>
+  <li>in Brazil the game gives no rewards for time spent playing: no daily gift and no achievement for a streak.</li>
+</ul>
+<p>Everything else stays the same. The game never locks you out and says nothing about your age.</p>
+<p><strong>Confirming your age:</strong> If Google Play asks you to confirm your age, the game shows a short note with a link to the Play Store, and an entry under Settings, Privacy. You confirm your age at Google Play, not in the game. The game keeps running either way.</p>
+<p><strong>The age question in Europe:</strong> In the EU, the EEA, the United Kingdom and Switzerland, you may agree to personalised ads yourself only from a certain age, between 13 and 16 depending on the country. So right before the consent form would appear for the first time, the game asks once in which year you were born. The year itself is not saved; the game only notes on your device whether you are under 16. If you are under 16, the consent form does not appear, all ads are non-personalised, and the game tells Google’s advertising software to treat your ad requests as those of a user under the age of consent. Google learns only that, not your age or your year of birth. If Google Play has already shared an age group, the game does not ask.</p>
+<p><strong>Ads in Brazil:</strong> If your phone is in Brazil, all ads are non-personalised, whatever your age. The game tells this from the country of the SIM card, of the mobile network and of the region set for the system language. It checks this on your device only and neither stores nor sends it.</p>
+<p>We use this information only to comply with these laws and to make the game suitable for your age. We never use it to target ads, to build profiles or for analysis, and we never pass it on. Legal basis: our legitimate interest in complying with the laws of the countries where we offer the game and in protecting younger players (Art. 6(1)(f) GDPR); for the age question, our obligation not to obtain consent to personalised ads from a child under the age of consent (Art. 6(1)(c) in conjunction with Art. 8 GDPR).</p>
+
+<h2>10. Other technical processes</h2>
 <ul>
   <li><strong>Rating:</strong> the game may open Google Play’s review dialog. The app does not learn whether or what you rate.</li>
   <li><strong>Shared puzzle cards:</strong> when you share a puzzle card, the game hands an image and a link to the app you choose. If someone installs the game through such a link, it reads once which level to open, as passed along by Google Play. This contains no personal data.</li>
   <li><strong>Reporting a problem:</strong> through “This level is broken” you can send us an e-mail. It contains the level ID, the app version, the device model, the Android version and the list of available sensors. You see the text before sending and decide yourself whether to send it. We use your message and your e-mail address only to answer you and to fix the problem, and delete them once the matter is settled.</li>
 </ul>
 
-<h2>10. Storage period, deletion and security</h2>
+<h2>11. Storage period, deletion and security</h2>
 <p>We store no personal data about you ourselves, apart from e-mails you send us. The web space for new levels only delivers files, and the counter database holds only sums that cannot be traced to anyone (section 8). Data processed by Google is stored according to Google’s own retention rules; you can manage it in your Google account, in your Play Games profile and in the ad settings of your device. Everything the game and Google’s software in the app transmit is encrypted in transit.</p>
 <p>Step-by-step instructions: <a href="delete.html#en">How to delete your data</a>.</p>
 
-<h2>11. Transfers outside the EU</h2>
+<h2>12. Transfers outside the EU</h2>
 <p>Google and GitHub may process data in the United States and other countries. Both rely on the EU-US Data Privacy Framework and on standard contractual clauses.</p>
 
-<h2>12. Children</h2>
-<p>Nonsensor is intended for people aged 13 and over and is not directed at children.</p>
+<h2>13. Children and young people</h2>
+<p>Nonsensor is intended for people aged 13 and over and is not directed at children. Its age ratings are USK 0, PEGI 3, ESRB Everyone and, in Brazil, 14 (not recommended for under 14). How the game protects younger players is described in section 9. Parents can limit playing time and purchases with Google Family Link. Age ratings, notes for parents and how to report a violation of children’s rights to us: <a href="notices.html#en">Notices and reporting</a>.</p>
 
-<h2>13. Your rights</h2>
-<p>You have the right of access, rectification, erasure, restriction of processing, data portability and objection, and the right to withdraw consent at any time. You can also lodge a complaint with a data protection authority. To exercise your rights, write to us at the address above.</p>
+<h2>14. Your rights</h2>
+<p>You have the right of access, rectification, erasure, restriction of processing, data portability and objection, and the right to withdraw consent at any time. You can also lodge a complaint with a data protection authority. To exercise your rights, write to us at the address above. If you live in Brazil, you also have the rights under the LGPD; they are listed in the <a href="privacidade.html" lang="pt-BR">Portuguese version</a>.</p>
 
-<h2>14. Changes</h2>
+<h2>15. Changes</h2>
 <p>When the game changes, we update this policy. The current version is always on this page.</p>
 </section>
 
 <section id="de" lang="de">
 <h1>Datenschutzerklärung</h1>
-<p class="meta">für das Android-Spiel „Nonsensor: Handy-Rätsel“ (Paket <code>com.seismicdrop.nonsensor</code>)<br>Stand: 17. November 2026</p>
+<p class="meta">für das Android-Spiel „Nonsensor: Handy-Rätsel“ (Paket <code>com.seismicdrop.nonsensor</code>)<br>Stand: 27. November 2026</p>
 
 <h2>1. Wer verantwortlich ist</h2>
 <address>
@@ -141,15 +158,17 @@ E-Mail: <a href="mailto:support@seismicdrop.com">support@seismicdrop.com</a>
   <li>Was die Sensoren deines Handys messen (Lage, Bewegung, Licht, Annäherung) und was das Spiel an Einstellungen ausliest (Lautstärke, Helligkeit, Dunkelmodus, Ladezustand, Flugmodus, Uhrzeit), wird nur auf deinem Gerät ausgewertet, um Rätsel zu lösen. Diese Werte werden nie übertragen. Verlässt du das Spiel mitten in einem Level, merkt es sich die Ausgangswerte dieses Levels auf deinem Gerät, bis du zurückkommst, damit das Level richtig weiterläuft. Sie sind nicht Teil der Gerätesicherung.</li>
   <li>Daten fließen über die eingebundenen Dienste von Google: Werbung, Käufe, Google Play Games, wenn du dich anmeldest, und, solange du mitzählst, Googles Prüfung, ob die Anfragen des Spiels echt sind.</li>
   <li>Das Spiel selbst holt neue Level und Einstellwerte von einem Webspace und sendet, nur wenn du zustimmst, anonyme Zähler. Eine Kennung von dir oder deinem Handy sendet es nie.</li>
+  <li>Wo ein Gesetz es verlangt, fragt das Spiel Google Play nach deiner Altersgruppe. In Europa fragt es dich vielleicht einmal nach deinem Geburtsjahr. Von beidem bleibt nur ein kurzer Vermerk auf deinem Gerät, und deine Altersgruppe verlässt es nie (Abschnitt 9).</li>
 </ul>
 
 <h2>3. Was auf deinem Gerät gespeichert wird</h2>
 <p>Dein Spielstand (gelöste Level, Funken, Einstellungen, Skins) liegt im privaten Speicher der App auf deinem Gerät. Er verschwindet, wenn du die App deinstallierst oder ihre Daten löschst. Ist bei dir die Gerätesicherung von Android eingeschaltet, kann der Spielstand Teil dieser Sicherung in deinem Google-Konto sein.</p>
 <p>Dort liegen auch die Level und Einstellwerte, die das Spiel geholt hat (Abschnitt 7). Wenn du anonym mitzählst (Abschnitt 8), liegen dort außerdem die Zähler, die noch aufs Senden warten, ein Vermerk, was schon gezählt ist, damit nichts doppelt zählt, und die Variante, in die deine Installation gelost wurde. Nichts davon ist eine Kennung, und nichts davon ist Teil der Gerätesicherung. Solange du mitzählst, legt die Software von Firebase dort außerdem das letzte Prüfzeichen ab und an welchen Tagen die Prüfung lief (Abschnitt 8). Beides kann Teil der Gerätesicherung sein; ein Prüfzeichen gilt nur kurz.</p>
+<p>Hat das Spiel etwas über dein Alter erfahren (Abschnitt 9), liegt dort außerdem ein kurzer Vermerk: ob der Schutzmodus gilt und ob du unter 16 bist. Der Vermerk ist weder Teil des Spielstands noch der Gerätesicherung.</p>
 
 <h2>4. Werbung (Google AdMob)</h2>
-<p>Das Spiel zeigt Werbung über Google AdMob, einen Dienst der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Werbung erscheint frühestens nach dem zehnten gelösten Level. Vor der ersten Anzeige fragen wir in Ländern, in denen das vorgeschrieben ist, über die Einwilligungsplattform von Google nach deiner Entscheidung.</p>
-<p>Um Anzeigen auszuliefern, zu messen und Betrug zu verhindern, erhebt Google über seine Werbesoftware in der App: die Werbe-ID und weitere Gerätekennungen, die IP-Adresse (daraus den ungefähren Standort), Angaben zum Gerät, deine Interaktionen mit Anzeigen und mit der App (zum Beispiel App-Starts, Antippen und Videoaufrufe) sowie Diagnosedaten wie Startzeit und Energieverbrauch. Personalisierte Werbung gibt es nur mit deiner Einwilligung; ohne sie erhältst du nicht personalisierte Anzeigen. Deine Entscheidung kannst du jederzeit in den Einstellungen des Spiels unter „Datenschutz-Optionen“ ändern; die Werbe-ID kannst du in den Android-Einstellungen zurücksetzen oder löschen.</p>
+<p>Das Spiel zeigt Werbung über Google AdMob, einen Dienst der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Werbung erscheint frühestens nach dem zehnten gelösten Level. Vor der ersten Anzeige fragen wir in Ländern, in denen das vorgeschrieben ist, über die Einwilligungsplattform von Google nach deiner Entscheidung. In Europa fragt das Spiel vorher einmal nach deinem Geburtsjahr (Abschnitt 9).</p>
+<p>Um Anzeigen auszuliefern, zu messen und Betrug zu verhindern, erhebt Google über seine Werbesoftware in der App: die Werbe-ID und weitere Gerätekennungen, die IP-Adresse (daraus den ungefähren Standort), Angaben zum Gerät, deine Interaktionen mit Anzeigen und mit der App (zum Beispiel App-Starts, Antippen und Videoaufrufe) sowie Diagnosedaten wie Startzeit und Energieverbrauch. Wo eine Einwilligung vorgeschrieben ist, gibt es personalisierte Werbung nur mit deiner Einwilligung; ohne sie erhältst du nicht personalisierte Anzeigen. In Brasilien und im Schutzmodus sind alle Anzeigen nicht personalisiert, auch mit Einwilligung (Abschnitt 9). Deine Entscheidung kannst du jederzeit in den Einstellungen des Spiels unter „Datenschutz-Optionen“ ändern; die Werbe-ID kannst du in den Android-Einstellungen zurücksetzen oder löschen.</p>
 <p>Rechtsgrundlage: deine Einwilligung (Art. 6 Abs. 1 Buchst. a DSGVO), soweit sie erforderlich ist; im Übrigen unser berechtigtes Interesse, ein kostenloses Spiel zu finanzieren (Art. 6 Abs. 1 Buchst. f DSGVO).</p>
 <p>Mehr dazu: <a href="https://policies.google.com/technologies/ads?hl=de">policies.google.com/technologies/ads</a> und <a href="https://business.safety.google/privacy/">business.safety.google/privacy</a>.</p>
 
@@ -165,7 +184,7 @@ E-Mail: <a href="mailto:support@seismicdrop.com">support@seismicdrop.com</a>
 <p>Rechtsgrundlage: unser berechtigtes Interesse, das Spiel aktuell zu halten und Fehler schnell zu beheben (Art. 6 Abs. 1 Buchst. f DSGVO). Mehr dazu: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
 
 <h2>8. Anonym mitzählen (freiwillig)</h2>
-<p>Vor deinem ersten Tagesrätsel fragt das Spiel einmal, ob es anonym mitzählen darf. Nur wenn du zustimmst, sendet es Zähler an eine Datenbank, die wir bei Google Firebase betreiben (Firebase Realtime Database, ein Dienst der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Die Datenbank steht in Belgien.</p>
+<p>Vor deinem ersten Tagesrätsel fragt das Spiel einmal, ob es anonym mitzählen darf. Im Schutzmodus (Abschnitt 9) fragt es nicht und zählt nicht. Nur wenn du zustimmst, sendet es Zähler an eine Datenbank, die wir bei Google Firebase betreiben (Firebase Realtime Database, ein Dienst der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Die Datenbank steht in Belgien.</p>
 <p>Gezählt wird:</p>
 <ul>
   <li>je Level: dass es zum ersten Mal geöffnet, zum ersten Mal gelöst, mit einem bezahlten Hinweis gelöst oder übersprungen wurde;</li>
@@ -178,31 +197,46 @@ E-Mail: <a href="mailto:support@seismicdrop.com">support@seismicdrop.com</a>
 <p><strong>Die Lösungsquote:</strong> Das Tagesrätsel zeigt, welcher Anteil der Spieler es heute gelöst hat, sobald mindestens 20 es begonnen haben. Dafür liest das Spiel zwei Zahlen aus derselben Datenbank, höchstens alle 30 Minuten, gleich ob du mitzählst oder nicht. Der Abruf nennt nur den Tag. Über dich wird dabei nichts gesendet, abgesehen von der IP-Adresse, die jeder Abruf trägt. Zählst du mit, trägt auch dieser Abruf das Prüfzeichen.</p>
 <p>Rechtsgrundlage: deine Einwilligung für das Mitzählen (Art. 6 Abs. 1 Buchst. a DSGVO); unser berechtigtes Interesse, die Lösungsquote zu zeigen und die Datenbank vor gefälschten Anfragen zu schützen (Art. 6 Abs. 1 Buchst. f DSGVO).</p>
 
-<h2>9. Weitere technische Vorgänge</h2>
+<h2>9. Altersangaben und Schutz für jüngere Spieler</h2>
+<p><strong>Altersangaben von Google Play:</strong> Manche Gesetze verlangen, dass App-Stores die Altersgruppe ihrer Nutzer weitergeben und dass Apps sie berücksichtigen, etwa in Texas und Brasilien und ab 2027 in Kalifornien und weiteren US-Bundesstaaten. Bei jedem Start fragt das Spiel Google Play auf deinem Gerät, ob so ein Gesetz für dich gilt. Nur dann fragt es Google Play nach deiner Altersgruppe, etwa „13 bis 15“ oder „18 und älter“. Dein genaues Alter oder dein Geburtsdatum gibt Google Play nie weiter. Überall sonst fragt das Spiel nichts, und du siehst keine Abfrage von Google Play.</p>
+<p>Aus der Antwort leitet das Spiel einen einzigen Vermerk ab: „erwachsen“, oder „geschützt“, wenn du unter 18 bist oder Google Play keine Altersgruppe mitteilt. Der Vermerk liegt im privaten Speicher der App auf deinem Gerät. Die Altersgruppe selbst, ihre Herkunft und alles Übrige aus der Antwort verwirft das Spiel sofort. Der Vermerk verlässt dein Gerät nie: Er geht nicht an uns, nicht an Googles Werbung, nicht an Firebase und nicht an Play Games, und er ist weder Teil des Spielstands noch der Gerätesicherung. Wie Google Play deine Altersgruppe kennt und weitergibt, erklärt die <a href="https://support.google.com/googleplay/answer/17232873?hl=de">Hilfe von Google Play</a>.</p>
+<p><strong>Der Schutzmodus</strong> gilt, wenn Google Play ein Alter unter 18 meldet, wenn Google Play dort, wo das Gesetz es verlangt, keine Altersgruppe mitteilt, oder wenn die Altersfrage ergeben hat, dass du unter 16 bist (siehe unten). Im Schutzmodus</p>
+<ul>
+  <li>sind alle Anzeigen nicht personalisiert, und dabei geht kein Alter mit;</li>
+  <li>zählt das Spiel nicht anonym mit, sendet keine Zähler, lässt seine Anfragen nicht von Google prüfen (Abschnitt 8) und fragt nicht, ob es mitzählen darf;</li>
+  <li>gibt es in Brasilien keine Belohnungen für Spielzeit: kein tägliches Geschenk und keinen Erfolg für eine Serie.</li>
+</ul>
+<p>Alles andere bleibt gleich. Das Spiel sperrt dich nie aus und sagt nichts über dein Alter.</p>
+<p><strong>Alter bestätigen:</strong> Bittet Google Play dich, dein Alter zu bestätigen, zeigt das Spiel einen kurzen Hinweis mit einem Link zum Play Store und einen Eintrag unter Einstellungen, Datenschutz. Bestätigt wird bei Google Play, nicht im Spiel. Das Spiel läuft so oder so weiter.</p>
+<p><strong>Die Altersfrage in Europa:</strong> In der EU, im EWR, im Vereinigten Königreich und in der Schweiz darfst du personalisierter Werbung erst ab einem bestimmten Alter selbst zustimmen, je nach Land zwischen 13 und 16. Deshalb fragt das Spiel einmal, in welchem Jahr du geboren bist, und zwar unmittelbar bevor das Einwilligungsformular zum ersten Mal käme. Das Jahr selbst wird nicht gespeichert; das Spiel vermerkt auf deinem Gerät nur, ob du unter 16 bist. Bist du unter 16, erscheint das Einwilligungsformular nicht, alle Anzeigen sind nicht personalisiert, und das Spiel weist Googles Werbesoftware an, deine Anzeigenanfragen wie die eines Nutzers unter dem Einwilligungsalter zu behandeln. Google erfährt nur das, nicht dein Alter und nicht dein Geburtsjahr. Hat Google Play schon eine Altersgruppe mitgeteilt, fragt das Spiel nicht.</p>
+<p><strong>Werbung in Brasilien:</strong> Steht dein Handy in Brasilien, sind alle Anzeigen nicht personalisiert, gleich wie alt du bist. Das erkennt das Spiel am Land der SIM-Karte, des Mobilfunknetzes und der Region, die zur Systemsprache eingestellt ist. Es prüft das nur auf deinem Gerät und speichert und sendet nichts davon.</p>
+<p>Diese Angaben nutzen wir nur, um diese Gesetze einzuhalten und das Spiel deinem Alter anzupassen. Wir nutzen sie nie, um Werbung auszurichten, Profile zu bilden oder etwas auszuwerten, und geben sie nie weiter. Rechtsgrundlage: unser berechtigtes Interesse, die Gesetze der Länder einzuhalten, in denen wir das Spiel anbieten, und jüngere Spieler zu schützen (Art. 6 Abs. 1 Buchst. f DSGVO); für die Altersfrage unsere Pflicht, keine Einwilligung in personalisierte Werbung von einem Kind unter dem Einwilligungsalter einzuholen (Art. 6 Abs. 1 Buchst. c in Verbindung mit Art. 8 DSGVO).</p>
+
+<h2>10. Weitere technische Vorgänge</h2>
 <ul>
   <li><strong>Bewertung:</strong> Das Spiel kann den Bewertungsdialog von Google Play öffnen. Ob und was du bewertest, erfährt die App nicht.</li>
   <li><strong>Geteilte Rätselkarten:</strong> Wenn du eine Rätselkarte teilst, übergibt das Spiel ein Bild und einen Link an die App, die du auswählst. Installiert jemand das Spiel über so einen Link, liest es einmalig die von Google Play mitgegebene Angabe, welches Level geöffnet werden soll. Personenbezogene Daten enthält sie nicht.</li>
   <li><strong>Fehler melden:</strong> Über „Dieses Level ist kaputt“ kannst du uns eine E-Mail schicken. Sie enthält die Kennung des Levels, die Version der App, das Gerätemodell, die Android-Version und die Liste der vorhandenen Sensoren. Du siehst den Text vor dem Absenden und entscheidest selbst, ob du ihn schickst. Deine Nachricht und deine E-Mail-Adresse verwenden wir nur, um dir zu antworten und den Fehler zu beheben, und löschen sie, sobald die Sache erledigt ist.</li>
 </ul>
 
-<h2>10. Speicherdauer, Löschung und Sicherheit</h2>
+<h2>11. Speicherdauer, Löschung und Sicherheit</h2>
 <p>Wir speichern selbst keine personenbezogenen Daten über dich, abgesehen von E-Mails, die du uns schickst. Der Webspace für neue Level liefert nur Dateien aus, und in der Zähler-Datenbank stehen nur Summen, die sich auf niemanden zurückführen lassen (Abschnitt 8). Daten, die Google verarbeitet, werden nach den Regeln von Google gespeichert; verwalten kannst du sie in deinem Google-Konto, in deinem Play-Games-Profil und in den Werbeeinstellungen deines Geräts. Alles, was das Spiel und Googles Software in der App übertragen, ist bei der Übertragung verschlüsselt.</p>
 <p>Schritt für Schritt: <a href="delete.html#de">So löschst du deine Daten</a>.</p>
 
-<h2>11. Übermittlung in Länder außerhalb der EU</h2>
+<h2>12. Übermittlung in Länder außerhalb der EU</h2>
 <p>Google und GitHub können Daten auch in den USA und in anderen Ländern verarbeiten. Beide stützen sich dafür auf das EU-US Data Privacy Framework und auf Standardvertragsklauseln.</p>
 
-<h2>12. Kinder</h2>
-<p>Nonsensor richtet sich an Personen ab 13 Jahren und nicht an Kinder.</p>
+<h2>13. Kinder und Jugendliche</h2>
+<p>Nonsensor richtet sich an Personen ab 13 Jahren und nicht an Kinder. Die Altersfreigaben sind USK 0, PEGI 3, ESRB „Jedes Alter“ und in Brasilien 14 (nicht empfohlen unter 14). Wie das Spiel jüngere Spieler schützt, steht in Abschnitt 9. Eltern können Spielzeit und Käufe mit Google Family Link begrenzen. Altersfreigaben, Hinweise für Eltern und wie du uns eine Verletzung von Kinderrechten meldest: <a href="notices.html#de">Hinweise und Meldeweg</a>.</p>
 
-<h2>13. Deine Rechte</h2>
-<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, eine Einwilligung jederzeit zu widerrufen. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren. Schreib uns dazu an die oben genannte Adresse.</p>
+<h2>14. Deine Rechte</h2>
+<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, eine Einwilligung jederzeit zu widerrufen. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren. Schreib uns dazu an die oben genannte Adresse. Lebst du in Brasilien, hast du außerdem die Rechte nach dem LGPD; sie stehen in der <a href="privacidade.html" lang="pt-BR">portugiesischen Fassung</a>.</p>
 
-<h2>14. Änderungen</h2>
+<h2>15. Änderungen</h2>
 <p>Wenn sich das Spiel ändert, passen wir diese Erklärung an. Die jeweils aktuelle Fassung steht auf dieser Seite.</p>
 </section>
 
-<footer>Nonsensor · <a href="mailto:support@seismicdrop.com">support@seismicdrop.com</a> · <a href="https://funnybuddys.github.io/impressum.html">Impressum / Legal notice</a></footer>
+<footer>Nonsensor · <a href="mailto:support@seismicdrop.com">support@seismicdrop.com</a> · <a href="notices.html">Notices / Hinweise</a> · <a href="termos.html" lang="pt-BR">Termos de uso</a> · <a href="https://funnybuddys.github.io/impressum.html">Impressum / Legal notice</a></footer>
 </main>
 </body>
 </html>
